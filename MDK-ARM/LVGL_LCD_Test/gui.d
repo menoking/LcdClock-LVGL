@@ -1,0 +1,34 @@
+lvgl_lcd_test\gui.o: ..\Hardware\LCD\GUI.c
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+lvgl_lcd_test\gui.o: ../Inc/stm32f4xx_hal_conf.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+lvgl_lcd_test\gui.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+lvgl_lcd_test\gui.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+lvgl_lcd_test\gui.o: ../Inc/core_cm4.h
+lvgl_lcd_test\gui.o: D:\KEIL\keil MDK\ARM\ARMCC\Bin\..\include\stdint.h
+lvgl_lcd_test\gui.o: ../Drivers/CMSIS/Include/cmsis_version.h
+lvgl_lcd_test\gui.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+lvgl_lcd_test\gui.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+lvgl_lcd_test\gui.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+lvgl_lcd_test\gui.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+lvgl_lcd_test\gui.o: D:\KEIL\keil MDK\ARM\ARMCC\Bin\..\include\stddef.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+lvgl_lcd_test\gui.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+lvgl_lcd_test\gui.o: ..\Hardware\LCD\Lcd_Driver.h
+lvgl_lcd_test\gui.o: ..\Hardware\LCD\GUI.h
+lvgl_lcd_test\gui.o: ..\Hardware\LCD\font.h

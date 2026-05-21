@@ -1,0 +1,17 @@
+{
+  "name": "LcdClock-LVGL",
+  "version": "1.0.0",
+  "description": "The LCD electronic clock based on STM32 developed by LVGL framework.",
+  "author": "Meno",
+  "license": "MIT",
+  "homepage": "https://github.com/menoking/LcdClock-LVGL",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/menoking/LcdClock-LVGL.git"
+  },
+  "bugs": {
+    "url": "https://github.com/menoking/LcdClock-LVGL/issues"
+  },
+  "engines": {
+  }
+}
